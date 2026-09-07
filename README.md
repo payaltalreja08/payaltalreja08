@@ -29,7 +29,7 @@ Alongside full-stack development, I actively explore Artificial Intelligence and
 
 ## Contact
 - Email: payaltalreja0808@gmail.com  
-- LinkedIn: https://linkedin.com/in/payal-talreja  
+- LinkedIn: www.linkedin.com/in/payal-talreja-94b52828a  
 
 ---
 
