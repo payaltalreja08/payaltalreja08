@@ -12,7 +12,7 @@ I enjoy building scalable software systems and intelligent applications, working
 
 ### What I'm Currently Up To
 
-- Working as a **Trainee at Sarvatra Technologies**, contributing to a transaction monitoring and detection system for my BE capstone.
+
 - Exploring **LLM applications, RAG architectures, LangChain, and LangGraph**.
 - Strengthening my backend engineering skills with **Java, Spring Boot, Node.js, and databases**.
 - Solving Data Structures and Algorithms problems across LeetCode, GeeksforGeeks, and CodeChef.
