@@ -81,7 +81,7 @@ I enjoy building scalable software systems and intelligent applications, working
 
 ### Achievements
 
-- **Competitive Programming:** Solved 250+ DSA problems across LeetCode, GeeksforGeeks, and CodeChef; ranked among the top 6.9% of LeetCode users in 2024.
+- **Competitive Programming:** Solved 250+ DSA problems across [Leetcode](https://leetcode.com/u/Payal_talreja/) , GeeksforGeeks, and CodeChef; ranked among the top 6.9% of LeetCode users in 2024.
 - **Mastercard Code for Change:** Selected among the top 200 candidates across multiple colleges, earning a Software Engineering Internship at Mastercard.
 - **Academic Performance:** CGPA of 9.18 at Pune Institute of Computer Technology.
 - **PICT Debate Competition:** Runner-up in the department-level debate competition.
