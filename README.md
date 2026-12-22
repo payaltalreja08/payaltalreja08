@@ -6,7 +6,7 @@ B.E. Information Technology undergraduate at **Pune Institute of Computer Techno
 
 I enjoy building scalable software systems and intelligent applications, working across backend engineering, data-intensive applications, and Generative AI to solve real-world problems.
 
-**Connect with me:** [Email](mailto:payaltalreja0808@gmail.com) | [LinkedIn](https://www.linkedin.com/in/payal-talreja-94b52828a/) | [GitHub](https://github.com/payaltalreja08)
+**Connect with me:** [Email](mailto:payaltalreja0808@gmail.com) | [LinkedIn](https://www.linkedin.com/in/payal-talreja-94b52828a/) | [GitHub](https://github.com/payaltalreja08) | [Portfolio](https://payal-porfolio.onrender.com/)
 
 ---
 
